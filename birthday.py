@@ -21,8 +21,8 @@ st.markdown("""
     background-size: 22px 22px;
     color: #2d2a4a;
 }
-.stApp p, .stApp li { font-family: 'Bubblegum Sans' ; font-size: 24px; color: #2d2a4a; }
-h1 {font-family: 'Bubblegum Sans' ; color: #ff6fa8; text-align: center; font-size: 56px; }
+.stApp p, .stApp li { font-family: 'Jua' ; font-size: 24px; color: #2d2a4a; }
+h1 {font-family: 'Jua' ; color: #ff6fa8; text-align: center; font-size: 56px; }
 .stButton > button {
     background-color: #ff6fa8; color: white;
     border: 3px solid #2d2a4a; border-radius: 8px;
