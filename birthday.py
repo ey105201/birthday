@@ -4,6 +4,32 @@ import streamlit as st
 NAME = "Babe"
 
 st.set_page_config(page_title="Happy 24th Birthday!" , page_icon="🎂")
+st.markdown("""
+<style>
+@keyframes bounce { 0%, 100% {transform: translateY(0)} 50% {transform: translateY(-20px)} }
+.bounce {font-size: 80px;  text-align: center; animation: bounce 1s infinite; }
+</style>
+<div class="bounce">🎂</div>
+""", unsafe_allow_html=True)
+
+st.markdown("""
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Gaegu:wgt@400;700&display=swap');
+.stApp {
+    background-color: #ffd9ec;
+    background-image: radial-gradient(#b9a8ff 1.5px, transparent 1.5px);
+    background-size: 22px 22px;
+    color: #2d2a4a;
+}
+.stApp p, .stApp li { font-family: 'Gaegu' , cursive; font-size: 24px; color: #2d2a4a; }
+h1 {font-family: 'Gaegu' , cursive; color: #ff6fa8; text-align: center; font-size: 56px; }
+.stButton > button {
+    background-color: #ff6fa8; color: white;
+    border: 3px solid #2d2a4a; border-radius: 8px;
+    box-shadow: 3px 3px 0 #2d2a4a;
+}
+<style/>
+""", unsafe_allow_html=True)
 
 st.title(f'🎉 Happy Birthday Babe!🎉')
 st.write('생일 축하해~💜')
