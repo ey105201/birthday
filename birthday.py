@@ -28,7 +28,7 @@ h1 {font-family: 'Jua' ; color: #ff6fa8; text-align: center; font-size: 56px; }
     border: 3px solid #2d2a4a; border-radius: 8px;
     box-shadow: 3px 3px 0 #2d2a4a;
 }
-<style/>
+</style>
 """, unsafe_allow_html=True)
 
 st.title(f'🎉 Happy Birthday Babe!🎉')
