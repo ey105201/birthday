@@ -161,7 +161,7 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title(f"🎉 Happy {AGE}th Birthday {NAME}! 🎉")
+st.title(f"🎉 Happy 24th Birthday Bubs! 🎉")
 st.markdown('<div class="subtitle">생일 축하해~ 💜</div>', unsafe_allow_html=True)
 
 st.markdown(
@@ -174,7 +174,6 @@ st.markdown(
         color: #242033;
         margin-bottom: 15px;
     ">
-        🎉 Happy Birthday! 🎉
     </h1>
     """,
     unsafe_allow_html=True
