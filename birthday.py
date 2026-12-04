@@ -185,7 +185,23 @@ st.markdown(
 # Button 1: candles
 if st.button("Light the candles 🕯️"):
     st.balloons()
-    st.success("Wish received! Delivery: soon, with kisses and snacks. 💜")
+    st.markdown(
+        """
+        <div style="
+            background-color: #E8DCFF !important;
+            color: #242033 !important;
+            border: 2px solid #B99BEA;
+            border-radius: 16px;
+            padding: 18px;
+            font-family: 'Jua', sans-serif;
+            font-size: 20px;
+            text-align: center;
+        ">
+            Wish received! Delivery: soon, with kisses and snacks. 💜
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
 
 # Button 2: random reasons
 REASONS = [
@@ -198,12 +214,45 @@ REASONS = [
 ]
 
 if st.button("Print a reason I love you 💌"):
-    st.info(random.choice(REASONS))
+    reason = random.choice(REASONS)
+    st.markdown(
+        f"""
+        <div style="
+            background-color: #E8DCFF !important;
+            color: #242033 !important;
+            border: 2px solid #B99BEA;
+            border-radius: 16px;
+            padding: 18px;
+            font-family: 'Jua', sans-serif;
+            font-size: 20px;
+            text-align: center;
+        ">
+            {reason}
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
 
 # Button 3: fake error / gift
 if st.button("Find my gift 🎁"):
-    st.error("ERROR 404: Gift not found.")
-    st.write("Just kidding! Check the basket 🧺")
+    st.markdown(
+        """
+        <div style="
+            background-color: #E8DCFF !important;
+            color: #242033 !important;
+            border: 2px solid #B99BEA;
+            border-radius: 16px;
+            padding: 18px;
+            font-family: 'Jua', sans-serif;
+            font-size: 20px;
+            text-align: center;
+        ">
+            ERROR 404: Gift not found. <br>
+            Just kidding! Check the basket 🧺
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
 
 # Button 4: things I love about you
 THINGS = [
@@ -221,9 +270,21 @@ THINGS = [
 ]
 
 if st.button("Print a thing I love about you 😘"):
-    st.info(random.choice(THINGS))
-
-st.markdown(
-    '<div class="footer">Made with lots of love, sprinkles, and a little bit of chaos. 💗</div>',
-    unsafe_allow_html=True,
-)
+    thing = random.choice(THINGS)
+    st.markdown(
+        f"""
+        <div style="
+            background-color: #E8DCFF !important;
+            color: #242033 !important;
+            border: 2px solid #B99BEA;
+            border-radius: 16px;
+            padding: 18px;
+            font-family: 'Jua', sans-serif;
+            font-size: 20px;
+            text-align: center;
+        ">
+            {thing}
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
