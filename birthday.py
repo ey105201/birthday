@@ -247,7 +247,7 @@ if st.button("Find my gift 🎁"):
             text-align: center;
         ">
             ERROR 404: Gift not found. <br>
-            Just kidding! To be continued...!
+            Just kidding! To be continued...!😉
         </div>
         """,
         unsafe_allow_html=True
