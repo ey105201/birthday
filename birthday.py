@@ -161,24 +161,26 @@ st.markdown(
     unsafe_allow_html=True,
 )
 
-st.title(f"🎉 Happy 24th Birthday Bubs! 🎉")
+st.title(f"🎉Happy 24th Birthday Bubs!🎉")
 st.markdown('<div class="subtitle">생일 축하해~ 💜</div>', unsafe_allow_html=True)
 
 st.markdown(
     """
-    <h1 style="
-        text-align: center;
-        white-space: nowrap;
-        font-family: 'Jua', sans-serif;
-        font-size: clamp(22px, 5vw, 42px);
-        color: #242033;
-        margin-bottom: 15px;
+    <div style="
+        text-align:center;
+        background:rgba(232, 220, 255, 0.85);
+        border:2px solid #b99bea;
+        border-radius:16px;
+        padding:12px 16px;
+        margin: 0.5rem 0 1.5rem 0;
+        color:#242033;
+        font-family:'Jua',sans-serif;
     ">
-    </h1>
+        Build status: successful. Age +1. No bugs found. ✨
+    </div>
     """,
-    unsafe_allow_html=True
+    unsafe_allow_html=True,
 )
-
 # Button 1: candles
 if st.button("Light the candles 🕯️"):
     st.balloons()
