@@ -87,7 +87,7 @@ st.markdown(
         width: 100%;
         min-height: 3.2rem;
         background: #f4b9d7 !important;
-        color: var(--ink) !important;
+        color: #e9aaf3 !important;
         border: 2px solid #242033 !important;
         border-radius: 16px !important;
         box-shadow: 3px 3px 0 #242033;
@@ -98,7 +98,7 @@ st.markdown(
 
     div.stButton > button:hover {
         background: #e8cfff !important;
-        color: var(--ink) !important;
+        color: #e9aaf3 !important;
         transform: translateY(-2px);
         box-shadow: 4px 5px 0 #242033;
         border-color: #242033 !important;
